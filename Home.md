@@ -11,6 +11,7 @@
 
 ### :small_blue_diamond: Provider Specific
 - [[3.1 OAuth2 Users (eg Gmail)|3.1 OAuth2 Users]]
+- [[3.2 Proton Mail Bridge Users|3.2 Proton Mail Bridge Users]]
 
 ### :small_blue_diamond: Extensions
 - [[4.1 Extensions]]
