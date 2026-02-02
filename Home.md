@@ -19,3 +19,7 @@
   - [[4.1.2 Markdown Here]]
   - [[4.1.3 uBlock Origin]]
   - [[4.1.4 CardBook]]
+
+### :small_blue_diamond: Miscellaneous
+- [[5.1 Miscellaneous]]
+  - [[5.1.1 Thunderbird Android]]
